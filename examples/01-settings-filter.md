@@ -1,16 +1,20 @@
-# FICTIONAL example
+# FICTIONAL example — a search box on the settings page
 
-OBJECTIVE
-Add a filter to a sample settings screen so a user can find a preference by name.
+WHAT I WANT
+The settings page gets a search box. Typing part of a setting's name leaves only the settings whose names contain those letters. Deleting the text brings the full list back.
 
-DONE-WHEN
-The filter narrows the visible preferences as text is entered, clearing the text restores the full list, and the relevant automated checks pass.
+HOW I'LL KNOW IT'S DONE
+I type "two" — only the two-step verification row is left. I clear the text — all the rows come back. Same thing on a phone.
 
-EVIDENCE
-Quote the automated check result and show a brief screen recording of filtering and clearing.
+WHAT IT SHOWS ME
+Two screenshots: the list filtered, and the list with the text cleared.
 
-OUT OF SCOPE
-No preference storage changes, no account changes, and no edits outside the sample settings screen and its tests.
+WHAT IT MUST NOT TOUCH
+How settings are saved. Anything outside the settings page.
 
-STOP IF
-The screen has no searchable preference labels: report the missing input and do not invent labels or change the data model.
+WHEN TO STOP
+If the setting names aren't plain text that can be searched, say what they are and stop. Don't guess and don't change the data.
+
+---
+
+Why this shape: the check is something a person can do in the browser in ten seconds — no test run needed. The "shows me" line is two pictures you can look at yourself. The stop line names a fact the agent can check before it starts.

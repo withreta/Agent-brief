@@ -1,28 +1,28 @@
-# FICTIONAL example — when the stop condition fires
+# FICTIONAL example — when the stop line fires
 
-*The brief:*
+*The note:*
 
-OBJECTIVE
-Add a "Download day sheet" button to the sample booking page that saves one day's bookings as a one-page PDF.
+WHAT I WANT
+The bookings page gets a "Download day sheet" button that saves one day's bookings as a one-page PDF.
 
-DONE-WHEN
-The button renders at 390px wide; the saved PDF has one row per booking for the chosen day, in start-time order; the page's automated checks exit 0.
+HOW I'LL KNOW IT'S DONE
+On a phone the button shows without scrolling sideways; the downloaded PDF opens and lists the same bookings as the day on the screen, in time order.
 
-EVIDENCE
-Quote the last five lines of the check run and attach the first page of one generated PDF.
+WHAT IT SHOWS ME
+The last few lines the command printed, and the first page of the PDF.
 
-OUT OF SCOPE
-No change to how bookings are stored, no time-zone work, nothing outside the sample booking page and its tests.
+WHAT IT MUST NOT TOUCH
+How bookings are saved. The other pages.
 
-STOP IF
-The sample booking data has no date or no start time: stop, list the fields that exist, and ask. Do not add fields to the data or invent times.
+WHEN TO STOP
+If the booking data has no date or no time: stop, tell me which pieces of information it does have, and ask. Don't add anything to the data, and don't make up times.
 
 ---
 
-*What happened (fictional):* the agent read the sample data and found bookings carry `day` (a weekday) and `slot` ("morning" or "afternoon") — no clock time, no date. It stopped before writing anything and reported:
+*What happened (fictional):* the agent read the data and found each booking carries a weekday (`day`) and a half of the day (`slot`: morning or afternoon) — and nothing else. It stopped before writing any code, and said:
 
-> No start-time field exists. Fields present: day (weekday), slot (morning/afternoon). Sorting by start time is not possible from this data. Options: sort by day then slot; or add a time field to the sample data.
+> There is no date and no start time in this data. What each booking has: day (a weekday), slot (morning or afternoon). I can't sort the day sheet by time from this. Two ways forward: sort by weekday then morning/afternoon, or add a time to the data first.
 
-The brief was changed; the data was not.
+The note was changed; the data was not.
 
-The useful part is the shape of the stop line: it names an absence the agent can check for — a missing field — instead of a vague "if unsure, ask". One read of the data ended the attempt, before a sort built on invented times could exist.
+What made the stop line work: it named something the agent could check for — a missing piece of information — instead of "ask if unsure". One look at the data ended the attempt, before an invented time could end up in a PDF.

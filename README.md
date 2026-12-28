@@ -1,22 +1,29 @@
 # Agent Brief
 
-**One page to fill before you hand work to a coding agent.**
+**Before you ask an AI agent to build something, write these four lines.**
 
-A vague request leaves an agent guessing what "done" means, and the guess is where an afternoon disappears. The Agent Brief replaces the guess with four fields and one stop condition:
+You tell your agent to add a button, fix a page, change some text. It comes back and says it's done. You look — and can't quite tell. It says it works. It says the checks pass. You're not sure there are any checks.
 
-- **Objective** — the outcome that exists when the work is over. Not the activity; the thing that is there afterwards.
-- **Done-when** — a check someone else could run, and one that can actually fail. "Works" is not a check.
-- **Evidence** — the exact thing to quote back when claiming the check passed: the line of test output, the file, the short recording.
-- **Out of scope** — what must not be touched, named by file or system.
-- **Stop if** — the condition that ends the attempt: if the brief is missing something it needs, the agent stops and names it rather than guessing.
+The Agent Brief is a short note you write before the work starts, and send in the same message as the request. It says what finished looks like, in terms you can check yourself.
 
-Fill the four fields, paste the filled brief into the same message as the task, and the agent works inside a boundary instead of around one.
+**What goes in the note:**
+
+1. **What I want, in one sentence.** "The sign-up page has a button that emails me a new password."
+2. **How I'll know it's done.** Something you can check with your own eyes, not the agent's word for it. "I open the page on my phone, tap the button, and see the line that says check your inbox."
+3. **What it shows me when it says done.** A screenshot. The exact line it printed. A few seconds of recording of the click. "It works" is not one of these.
+4. **What it must not touch.** The pages and features that already work.
+
+And one line that helps when the request is missing something:
+
+5. **When to stop.** "If you can't find where the button goes, tell me what you see and ask. Don't guess."
+
+The note takes two minutes. In return, the agent has something it can fail at — instead of guessing quietly and calling it done.
 
 ## Examples in this repo
 
-- [`examples/01-settings-filter.md`](examples/01-settings-filter.md) — a filled brief for a small UI task, with its evidence.
-- [`examples/02-stop-if-fires.md`](examples/02-stop-if-fires.md) — a brief whose data was missing a field: the stop line named it, the agent stopped after one read, and the data was not invented to fit.
-- [`examples/03-check-that-can-fail.md`](examples/03-check-that-can-fail.md) — a done-when that could not fail, and the rewrite that gives it three ways to go red.
+- [`examples/01-settings-filter.md`](examples/01-settings-filter.md) — a search box on a settings page, and the two things to look at when the agent says it's finished.
+- [`examples/02-stop-if-fires.md`](examples/02-stop-if-fires.md) — the request needed a fact the data didn't have; the agent listed what it found and stopped instead of inventing it.
+- [`examples/03-check-that-can-fail.md`](examples/03-check-that-can-fail.md) — "it looks better now" turned into something a person can look at and answer yes or no.
 
 The examples are fictional and written for this repository.
 

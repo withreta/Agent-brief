@@ -1,17 +1,17 @@
-# 03 — Rewrite a done-when that can't fail
+# 03 — "Looks better" is not a check
 
 Weak:
 
-DONE-WHEN
-The booking page looks cleaner and the export works.
+HOW I'LL KNOW IT'S DONE
+The page looks cleaner and the download works.
 
-Nothing in that line can be run by someone else, and nothing in it can fail — so it cannot confirm anything. "Works" is a verdict, not a check.
+Nobody else could look at that and say yes or no, and nothing in it could fail. "Works" is a verdict, not something you can see.
 
 Rewritten:
 
-DONE-WHEN
-At 1280px and 390px the page has no horizontal scroll; the export saves a PDF whose row count equals the number of bookings in the sample data for that day; the page's automated checks exit 0.
+HOW I'LL KNOW IT'S DONE
+On my phone the page doesn't scroll sideways and the button is there without scrolling; the downloaded PDF opens and lists the same bookings as the list on the screen.
 
-Now each piece has an observation and a way to fail: a viewport width where scrolling would show, a count that can mismatch the source, an exit code that can be non-zero. Three checks, three possible reds.
+Now there are three things to look at, and each can be wrong: the sideways scroll, the missing button, the booking missing from the PDF.
 
-The move is the same every time: name the thing to look at, then the result that would make it fail.
+Same rule every time: name what you'll look at, then say how it would look if it were wrong.
